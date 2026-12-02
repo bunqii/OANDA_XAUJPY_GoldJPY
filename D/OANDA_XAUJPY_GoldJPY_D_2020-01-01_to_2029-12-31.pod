@@ -6,7 +6,7 @@
   "chunk_end": "2029-12-31",
   "parquet_file": "OANDA_XAUJPY_GoldJPY_D_2020-01-01_to_2029-12-31.parquet",
   "data_file": "OANDA_XAUJPY_GoldJPY_D_2020-01-01_to_2029-12-31.parquet",
-  "row_count": 1785,
+  "row_count": 1786,
   "first_candle": {
     "time": 1577916000,
     "Time": "2020-01-01T22:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 22037
   },
   "last_candle": {
-    "time": 1795989600,
-    "Time": "2026-11-29T22:00:00.000000000Z",
-    "open": 583032.0,
-    "high": 590870.0,
-    "low": 575793.0,
-    "close": 578908.0,
-    "volume": 634367
+    "time": 1796076000,
+    "Time": "2026-11-30T22:00:00.000000000Z",
+    "open": 579320.0,
+    "high": 587600.0,
+    "low": 572658.0,
+    "close": 580048.0,
+    "volume": 623345
   },
   "csv_file": "OANDA_XAUJPY_GoldJPY_D_2020-01-01_to_2029-12-31.parquet",
-  "csv_row_count": 1785,
+  "csv_row_count": 1786,
   "csv_first_candle": {
     "time": 1577916000,
     "Time": "2020-01-01T22:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 22037
   },
   "csv_last_candle": {
-    "time": 1795989600,
-    "Time": "2026-11-29T22:00:00.000000000Z",
-    "open": 583032.0,
-    "high": 590870.0,
-    "low": 575793.0,
-    "close": 578908.0,
-    "volume": 634367
+    "time": 1796076000,
+    "Time": "2026-11-30T22:00:00.000000000Z",
+    "open": 579320.0,
+    "high": 587600.0,
+    "low": 572658.0,
+    "close": 580048.0,
+    "volume": 623345
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-01T15:58:44.000000000Z",
-  "generated_at": "2026-12-01T15:58:44.000000000Z",
+  "verified_at": "2026-12-02T21:44:58.000000000Z",
+  "generated_at": "2026-12-02T21:44:58.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-11-25T22:00:00Z",
-        "to": "2026-11-30T22:00:00Z",
+        "from": "2026-11-28T22:00:00Z",
+        "to": "2026-12-01T22:00:00Z",
         "code": 200,
         "msg": "OK"
       }
